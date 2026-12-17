@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b35">
+  <meta name="description" content="Моя история восстановления после травмы шейного отдела позвоночника. Информация о способах поддержки реабилитации.">
+  <title>Мой путь к восстановлению — помощь на реабилитацию</title>
+  <style>
+    :root {
+      --green: #176b35;
+      --green-dark: #0c4825;
+      --green-soft: #edf7e9;
+      --ink: #17251b;
+      --muted: #5b6b60;
+      --paper: #fff;
+      --line: #d7e8d4;
+      --gold: #d99a22;
+      --shadow: 0 16px 40px rgba(20, 72, 35, .10);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, #f3faef 0, #fff 430px, #f6faf3 100%);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+    .hero {
+      padding: 28px 0 54px;
+      background:
+        radial-gradient(ellipse at 85% 5%, rgba(166, 218, 112, .42), transparent 35%),
+        linear-gradient(135deg, #f5fbef, #e6f4df);
+      border-bottom: 1px solid var(--line);
+    }
+    .topline {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; margin-bottom: 30px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--green-dark); font-weight: 800; }
+    .brand-mark {
+      display: grid; place-items: center; width: 42px; height: 42px;
+      border-radius: 14px; background: var(--green); color: white; font-size: 23px;
+    }
+    .nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+    .nav a { text-decoration: none; }
+    .nav a:hover { color: var(--green); }
+    .hero-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(26px, 5vw, 64px); align-items: center; }
+    .photo-frame {
+      padding: 9px; background: white; border: 1px solid #d5e8ce;
+      border-radius: 28px; box-shadow: var(--shadow);
+    }
+    .photo-frame img { display: block; width: 100%; max-height: 610px; object-fit: cover; object-position: center 38%; border-radius: 20px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px;
+      border-radius: 999px; background: #dff0d8; color: var(--green-dark);
+      font-size: 13px; font-weight: 750; letter-spacing: .02em;
+    }
+    h1 { margin: 18px 0 16px; max-width: 700px; font-size: clamp(34px, 5vw, 58px); line-height: 1.06; letter-spacing: -.035em; color: var(--green-dark); }
+    .lead { max-width: 610px; color: #43564a; font-size: clamp(17px, 2vw, 20px); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 27px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 9px;
+      min-height: 48px; padding: 12px 19px; border-radius: 14px;
+      background: var(--green); color: white; text-decoration: none; font-weight: 750;
+      box-shadow: 0 8px 18px rgba(23, 107, 53, .18); border: 0; cursor: pointer;
+    }
+    .btn.secondary { background: white; color: var(--green-dark); border: 1px solid var(--line); box-shadow: none; }
+    main { padding: 58px 0 70px; }
+    section { scroll-margin-top: 22px; }
+    .section-head { max-width: 760px; margin: 0 auto 28px; text-align: center; }
+    .section-head h2 { margin: 0 0 10px; color: var(--green-dark); font-size: clamp(28px, 4vw, 40px); line-height: 1.15; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .story-card, .payment-card, .note-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .story-card { max-width: 900px; margin: 0 auto; padding: clamp(22px, 4vw, 42px); }
+    .date { display: inline-block; margin-bottom: 18px; color: var(--green); font-weight: 800; }
+    .story-card p { margin: 0 0 18px; font-size: 17px; }
+    .story-card p:last-child { margin-bottom: 0; }
+    .quote {
+      margin: 28px 0 0; padding: 18px 22px; border-left: 4px solid #79b65b;
+      background: var(--green-soft); border-radius: 0 14px 14px 0; color: var(--green-dark); font-weight: 650;
+    }
+    .payments { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .payment-card { padding: 25px; }
+    .payment-card h3 { margin: 0 0 6px; color: var(--green-dark); font-size: 22px; }
+    .payment-card .sub { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+    .detail { padding: 13px 14px; background: #f5faf2; border: 1px solid #e1efdc; border-radius: 12px; overflow-wrap: anywhere; }
+    .detail strong { display: block; margin-bottom: 4px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .detail span { font-size: 17px; font-weight: 750; letter-spacing: .01em; }
+    .copy {
+      margin-top: 12px; padding: 9px 13px; border: 1px solid #cfe2c9; border-radius: 10px;
+      background: white; color: var(--green-dark); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .copy:hover { background: var(--green-soft); }
+    .wide { grid-column: 1 / -1; }
+    .note-card { max-width: 900px; margin: 20px auto 0; padding: 20px 24px; color: var(--muted); font-size: 14px; }
+    footer { padding: 28px 0; background: var(--green-dark); color: #eaf5e7; text-align: center; }
+    footer strong { display: block; margin-bottom: 5px; font-size: 20px; }
+    footer p { margin: 0; opacity: .85; font-size: 14px; }
+    .toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: #183d26; color: white; padding: 11px 16px; border-radius: 12px; transition: .2s; box-shadow: var(--shadow); }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 28px, 560px); }
+      .topline { align-items: flex-start; flex-direction: column; margin-bottom: 22px; }
+      .nav { gap: 14px; }
+      .hero { padding: 18px 0 38px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 25px; }
+      .photo-frame { max-width: 460px; margin: 0 auto; }
+      .photo-frame img { max-height: 520px; }
+      h1 { margin-top: 14px; }
+      main { padding: 42px 0 52px; }
+      .payments { grid-template-columns: 1fr; }
+      .wide { grid-column: auto; }
+      .payment-card { padding: 21px; }
+      .story-card p { font-size: 16px; }
+    }
+    @media (max-width: 380px) {
+      .wrap { width: calc(100% - 22px); }
+      .nav { font-size: 13px; gap: 11px; }
+      .btn { width: 100%; }
+      .detail span { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="topline">
+        <div class="brand"><span class="brand-mark">♡</span><span>Мой путь к восстановлению</span></div>
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#story">Моя история</a>
+          <a href="#help">Как помочь</a>
+        </nav>
+      </div>
+      <div class="hero-grid">
+        <div class="photo-frame">
+          <img src="assets/photo.jpg" alt="Фотография автора истории в инвалидной коляске">
+        </div>
+        <div>
+          <span class="eyebrow">Сбор средств на реабилитацию</span>
+          <h1>Каждый шаг вперёд имеет значение</h1>
+          <p class="lead">17 апреля 2022 года моя жизнь изменилась после травмы шейного отдела позвоночника. Сейчас я продолжаю долгий путь восстановления и нуждаюсь в реабилитации.</p>
+          <div class="actions">
+            <a class="btn" href="#help">Как помочь <span aria-hidden="true">→</span></a>
+            <a class="btn secondary" href="#story">Прочитать мою историю</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="story">
+      <div class="section-head">
+        <h2>Моя история</h2>
+        <p>О том, что произошло, и почему реабилитация так важна для меня.</p>
+      </div>
+      <article class="story-card">
+        <span class="date">17.04.2022</span>
+        <p>Я со своим другом катался на велосипеде. Из-за своей невнимательности, съезжая с горки, перелетел через руль и упал на спину. Сразу же попытался подняться, но тело меня не слушалось, и было тяжело дышать — я даже не мог говорить. Хорошо, что друг быстро среагировал и вызвал скорую помощь. После этого меня забрали в больницу и провели операцию.</p>
+        <p>В итоге я получил травму шейного позвонка. Когда очнулся, хотел пошевелить руками, но они меня не слушались. Также я не мог разговаривать, так как был на вентиляции лёгких. Мне поставили диагноз: оскольчатый перелом C3 позвонка со стенозом позвоночного канала, ушибом и сдавлением спинного мозга.</p>
+        <p>Спустя полгода по больницам я приехал домой. Через некоторое время поехал на реабилитацию в Аксаковщину. Но с моим диагнозом восстановление — это очень долгий путь, но я не опускаю руки и иду вперёд.</p>
+        <div class="quote">Я продолжаю двигаться вперёд и благодарен каждому, кто поддерживает меня на этом пути.</div>
+      </article>
+    </section>
+
+    <section id="help" style="padding-top:58px">
+      <div class="section-head">
+        <h2>Как можно помочь</h2>
+        <p>Если вы хотите поддержать мою реабилитацию, ниже указаны реквизиты из предоставленного объявления.</p>
+      </div>
+      <div class="payments">
+        <article class="payment-card">
+          <h3>МТС</h3>
+          <p class="sub">Пополнение баланса</p>
+          <div class="detail"><strong>Номер телефона</strong><span>+375 (33) 350-93-93</span></div>
+          <button class="copy" data-copy="+375 (33) 350-93-93">Скопировать номер</button>
+        </article>
+        <article class="payment-card">
+          <h3>Беларусбанк</h3>
+          <p class="sub">Счёт Беларусбанк</p>
+          <div class="detail"><strong>Номер счёта</strong><span>BY08 AKBB 3134 0000 0390 4007 0000</span></div>
+          <button class="copy" data-copy="BY08 AKBB 3134 0000 0390 4007 0000">Скопировать счёт</button>
+        </article>
+        <article class="payment-card wide">
+          <h3>Белагропромбанк</h3>
+          <p class="sub">Благотворительный счёт</p>
+          <div class="detail" style="margin-bottom:12px"><strong>Номер договора благотворительного счёта</strong><span>3452165</span></div>
+          <div class="detail"><strong>Номер счёта</strong><span>BY56 BAPB 3134 1005 4001 8000 0000</span></div>
+          <button class="copy" data-copy="BY56 BAPB 3134 1005 4001 8000 0000">Скопировать счёт</button>
+        </article>
+      </div>
+      <div class="note-card">
+        Перед публикацией проверьте, что реквизиты действующие и принадлежат получателю помощи. При возможности добавьте на сайт подтверждающие документы, сведения о планируемой реабилитации и контакты для вопросов. Не размещайте CVV/CVC, PIN-коды или коды подтверждения.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>Спасибо за вашу помощь ♡</strong>
+      <p>Каждая поддержка важна. Спасибо, что прочитали мою историю.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Скопировано</div>
+  <script>
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    document.querySelectorAll('[data-copy]').forEach(button => {
+      button.addEventListener('click', async () => {
+        const value = button.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(value);
+          toast.textContent = 'Скопировано';
+        } catch {
+          toast.textContent = 'Не удалось скопировать — выделите реквизиты вручную';
+        }
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+      });
+    });
+  </script>
+</body>
+</html>
